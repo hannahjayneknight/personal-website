@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+
+# Private career material. This repository is public - none of this belongs in it.
+.claude/
+Career narrative*.md
+*.pdf
+*.csv

@@ -4996,3 +4996,344 @@ b, strong {
     max-height: 80vh;
   }
 }
+
+
+/* ==========================================================================
+   Site customisations
+   ========================================================================== */
+
+/* --- Project cards -------------------------------------------------------
+   The overlay is absolutely positioned, so the card itself must be the
+   containing block. Without this it sizes to the nearest positioned
+   ancestor (the grid column) and spills past the image. */
+.project-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  overflow: hidden;
+  border-radius: 6px;
+  line-height: 0;
+}
+
+.project-button > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.image__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  font-family: Inter, sans-serif;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.project-button:hover .image__overlay,
+.project-button:focus-visible .image__overlay {
+  opacity: 1;
+}
+
+.project-button:focus-visible {
+  outline: 2px solid #1a1a1a;
+  outline-offset: 3px;
+}
+
+/* Touch devices have no hover, so keep the label permanently legible. */
+@media (hover: none) {
+  .image__overlay {
+    opacity: 1;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.15) 60%);
+    justify-content: flex-end;
+  }
+}
+
+.card-title {
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: center;
+  margin: 0 0 6px;
+}
+
+.card-meta {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+/* --- Icons ---------------------------------------------------------------- */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px 8px 10px;
+  border: 1px solid rgba(26, 26, 26, 0.15);
+  border-radius: 999px;
+  background: none;
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.back:hover,
+.back:focus-visible {
+  background: rgba(26, 26, 26, 0.06);
+  border-color: rgba(26, 26, 26, 0.3);
+}
+
+.back .material-symbols-outlined {
+  font-size: 20px;
+}
+
+/* --- Project detail media ------------------------------------------------- */
+.project-media > img,
+.project-media > video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 64px;
+  border-radius: 6px;
+}
+
+.project-media .media-caption {
+  margin-top: -52px;
+  margin-bottom: 64px;
+  font-size: 13px;
+  opacity: 0.65;
+}
+
+.project-media .youtube-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin-bottom: 64px;
+  border: 0;
+  border-radius: 6px;
+}
+
+/* Screenshots that are too narrow to stand alone at full width */
+.media-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 64px;
+}
+
+.media-grid.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.media-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.media-grid .span-all {
+  grid-column: 1 / -1;
+}
+
+/* Give the text column room to breathe away from the media column. */
+@media (min-width: 768px) {
+  .project-copy {
+    padding-right: 48px;
+  }
+}
+
+/* --- Earlier highlights strip --------------------------------------------- */
+.highlight-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.highlight-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.highlight-item .award {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  opacity: 0.6;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* --- Thoughts ------------------------------------------------------------- */
+.thought-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.thought-list li {
+  border-top: 1px solid rgba(26, 26, 26, 0.12);
+}
+
+.thought-list li:last-child {
+  border-bottom: 1px solid rgba(26, 26, 26, 0.12);
+}
+
+.thought-list a {
+  display: block;
+  padding: 20px 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.thought-list a:hover .thought-title {
+  text-decoration: underline;
+}
+
+.thought-date {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 4px;
+}
+
+.thought-title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.thought-summary {
+  margin-top: 4px;
+  opacity: 0.75;
+}
+
+/* Rendered post body */
+.thought-body {
+  max-width: 44em;
+  line-height: 1.7;
+}
+
+.thought-body h1 { font-size: 30px; line-height: 1.3; margin: 0 0 8px; }
+.thought-body h2 { font-size: 22px; line-height: 1.35; margin: 36px 0 10px; }
+.thought-body h3 { font-size: 18px; line-height: 1.4; margin: 28px 0 8px; }
+.thought-body p { margin: 0 0 18px; }
+.thought-body ul,
+.thought-body ol { margin: 0 0 18px; padding-left: 22px; }
+.thought-body li { margin-bottom: 8px; }
+.thought-body blockquote {
+  margin: 0 0 18px;
+  padding-left: 16px;
+  border-left: 3px solid rgba(26, 26, 26, 0.18);
+  opacity: 0.85;
+}
+.thought-body code {
+  background: rgba(26, 26, 26, 0.06);
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+.thought-body pre {
+  background: rgba(26, 26, 26, 0.06);
+  padding: 14px 16px;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin: 0 0 18px;
+}
+.thought-body pre code { background: none; padding: 0; }
+.thought-body img { max-width: 100%; height: auto; border-radius: 6px; }
+.thought-body a { color: inherit; text-decoration: underline; }
+
+.thought-status {
+  opacity: 0.6;
+  padding: 20px 0;
+}
+
+/* Illustrations that should not run the full column width */
+.project-media > img.media-small {
+  max-width: 220px;
+  width: 100%;
+}
+
+/* --- v2 hero -------------------------------------------------------------- */
+.hero-thesis {
+  font-size: 34px;
+  line-height: 1.35;
+  font-weight: 700;
+  max-width: 21em;
+  margin: 0;
+}
+
+.hero-sub {
+  margin-top: 14px;
+  opacity: 0.65;
+  font-size: 17px;
+}
+
+.thread-line {
+  font-style: italic;
+  opacity: 0.7;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* --- v3 full-screen hero ---------------------------------------------------- */
+.hero-full {
+  min-height: calc(100vh - 110px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-bottom: 60px;
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: 40px auto 0;
+  border-radius: 10px;
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.5;
+  transition: opacity 0.2s ease;
+}
+
+.hero-scroll:hover { opacity: 1; }
+.hero-scroll .material-symbols-outlined { font-size: 36px; }

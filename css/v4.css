@@ -1,0 +1,310 @@
+/* Minimal text-first layout. No framework. */
+
+* { box-sizing: border-box; }
+
+:root {
+  --ink: #18181b;
+  --muted: #71717a;
+  --faint: #a1a1aa;
+  --line: #e4e4e7;
+  --bg: #ffffff;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Inter, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* --- header ---------------------------------------------------------------- */
+header.site {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 48px 0 0;
+}
+
+header.site img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+header.site .name {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+header.site .role {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* --- sections ---------------------------------------------------------------- */
+section { padding: 40px 0 0; }
+
+/* Breathing room before the footer on every view. */
+.section-last { padding-bottom: 140px; }
+.Project { padding-bottom: 140px; }
+#thought-post { padding-bottom: 160px; }
+
+h2 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 16px;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+.intro {
+  font-size: 17px;
+}
+
+.intro .thesis {
+  font-weight: 600;
+}
+
+.intro p { margin: 0 0 14px; }
+
+/* --- work / earlier lists ---------------------------------------------------- */
+.worklist { margin: 0; padding: 0; list-style: none; }
+
+.worklist li { border-top: 1px solid var(--line); }
+.worklist li:last-child { border-bottom: 1px solid var(--line); }
+
+.worklist button,
+.worklist .row-static {
+  display: block;
+  width: 100%;
+  padding: 14px 2px;
+  background: none;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.worklist .row-static { cursor: default; }
+
+.worklist .t {
+  font-weight: 600;
+}
+
+.worklist .d {
+  color: var(--muted);
+}
+
+.worklist .y {
+  float: right;
+  color: var(--faint);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  padding-top: 2px;
+}
+
+.worklist button:hover .t { text-decoration: underline; }
+
+/* --- thoughts ---------------------------------------------------------------- */
+.thought-list { margin: 0; padding: 0; list-style: none; }
+.thought-list li { border-top: 1px solid var(--line); }
+.thought-list li:last-child { border-bottom: 1px solid var(--line); }
+.thought-list a { display: block; padding: 14px 2px; }
+.thought-list a:hover .thought-title { text-decoration: underline; }
+.thought-date { display: block; font-size: 13px; color: var(--faint); }
+.thought-title { font-weight: 600; }
+.thought-summary { display: block; color: var(--muted); }
+.thought-status { padding: 14px 2px; color: var(--muted); }
+
+/* --- contact ---------------------------------------------------------------- */
+.contact a {
+  color: var(--muted);
+  margin-right: 20px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact a:hover { color: var(--ink); }
+
+/* --- project detail ---------------------------------------------------------- */
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 48px 0 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 14px;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.back:hover { color: var(--ink); }
+.back .material-symbols-outlined { font-size: 18px; }
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.Project h1 {
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 4px;
+}
+
+.proj-meta {
+  font-size: 14px;
+  color: var(--faint);
+  margin: 0 0 10px;
+}
+
+.thread-line {
+  font-style: italic;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+.proj-body p { margin: 0 0 16px; }
+.proj-body a { text-decoration: underline; text-underline-offset: 3px; }
+
+.project-media { margin-top: 36px; }
+
+.project-media img,
+.project-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.project-media img.media-small { max-width: 200px; }
+
+.media-caption {
+  margin: -32px 0 40px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.media-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.media-grid img { margin: 0; }
+.media-grid .span-all { grid-column: 1 / -1; }
+
+.youtube-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+/* --- thought post ---------------------------------------------------------------- */
+.thought-body h1 { font-size: 24px; line-height: 1.3; margin: 0 0 8px; }
+.thought-body h2 { font-size: 18px; color: var(--ink); margin: 28px 0 8px; }
+.thought-body blockquote {
+  margin: 0 0 16px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line);
+  color: var(--muted);
+}
+.thought-body code {
+  background: #f4f4f5;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+.thought-body pre { background: #f4f4f5; padding: 12px 14px; border-radius: 8px; overflow-x: auto; }
+.thought-body pre code { background: none; padding: 0; }
+.thought-body img { max-width: 100%; border-radius: 8px; }
+.thought-body a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 480px) {
+  .worklist .y { display: none; }
+}
+
+/* --- footer ------------------------------------------------------------------ */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 72px 0 120px;
+  margin-top: 40px;
+}
+
+.footer-links a {
+  color: var(--muted);
+  margin-right: 20px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-links a:hover { color: var(--ink); }
+
+.footer-note {
+  margin-top: 28px;
+  font-size: 13px;
+  color: var(--faint);
+}
+
+/* --- identity mark ------------------------------------------------------------ */
+header.site .mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 0;
+  object-fit: contain;
+}
+
+/* --- about photo -------------------------------------------------------------- */
+.about-photo {
+  float: right;
+  width: 190px;
+  height: auto;
+  border-radius: 8px;
+  margin: 4px 0 18px 26px;
+}
+
+@media (max-width: 560px) {
+  .about-photo {
+    float: none;
+    display: block;
+    width: 170px;
+    margin: 0 0 20px;
+  }
+}
+
+/* The tinpot signs off the page as well as opening it. */
+.footer-mark {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  opacity: 0.45;
+  margin-bottom: 18px;
+}
