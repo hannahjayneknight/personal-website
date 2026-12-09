@@ -1,53 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 250" width="620" height="250" font-family="Inter, -apple-system, sans-serif" role="img" aria-label="The Dutch BSN detector is run against the Danish CPR test dataset, the German ID test dataset and every other detector's dataset. Anything it flags in those is a false positive.">
-  <rect width="620" height="250" fill="#fbfbfa" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" width="620" height="300" font-family="Inter, -apple-system, sans-serif" role="img" aria-label="The Dutch BSN detector is run against the Danish CPR test dataset, the German ID test dataset and every other detector's dataset. Anything it flags in those is a false positive.">
+  <rect width="620" height="300" fill="#fbfbfa" rx="8"/>
 
   <!-- the question being asked -->
-  <text x="26" y="168" font-size="11" fill="#71717a">are there any</text>
-  <text x="26" y="188" font-size="13.5" fill="#18181b" font-weight="600">Dutch BSN numbers</text>
-  <text x="26" y="206" font-size="11" fill="#71717a">in...</text>
+  <text x="26" y="112" font-size="11" fill="#71717a">are there any</text>
+  <text x="26" y="132" font-size="13.5" fill="#18181b" font-weight="600">Dutch BSN</text>
+  <text x="26" y="150" font-size="13.5" fill="#18181b" font-weight="600">numbers</text>
+  <text x="26" y="170" font-size="11" fill="#71717a">in...</text>
 
-  <!-- fan out, arriving at the top of each dataset -->
+  <!-- three branches, nested so they cannot cross -->
   <g fill="none" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M166 158 C 206 96, 272 58, 312 82"/>
-    <path d="M166 158 C 228 70, 378 42, 436 68"/>
-    <path d="M166 158 C 250 48, 446 28, 548 50"/>
-    <path d="M306 75 L313 84 L320 76"/>
-    <path d="M430 61 L437 70 L444 62"/>
-    <path d="M542 43 L549 52 L556 44"/>
+    <path d="M176 134 C 214 134, 222 54, 268 54"/>
+    <path d="M176 134 H 268"/>
+    <path d="M176 134 C 214 134, 222 214, 268 214"/>
+    <path d="M262 48 L271 54 L262 60"/>
+    <path d="M262 128 L271 134 L262 140"/>
+    <path d="M262 208 L271 214 L262 220"/>
   </g>
 
   <!-- the datasets it is checked against -->
   <g>
-    <rect x="264" y="88" width="100" height="76" rx="6" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+    <rect x="278" y="24" width="186" height="60" rx="6" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
     <g fill="none" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M300 104 h18 l8 8 v18 h-26 z"/>
-      <path d="M318 104 v8 h8"/>
+      <path d="M300 40 h18 l8 8 v20 h-26 z"/>
+      <path d="M318 40 v8 h8"/>
     </g>
-    <text x="314" y="146" font-size="10.5" fill="#18181b" text-anchor="middle">Danish CPR</text>
-    <text x="314" y="159" font-size="10" fill="#71717a" text-anchor="middle">test dataset</text>
+    <text x="340" y="50" font-size="11.5" fill="#18181b">Danish CPR</text>
+    <text x="340" y="66" font-size="10.5" fill="#71717a">test dataset</text>
   </g>
 
   <g>
-    <rect x="388" y="74" width="100" height="76" rx="6" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+    <rect x="278" y="104" width="186" height="60" rx="6" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
     <g fill="none" stroke="#a1a1aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M424 90 h18 l8 8 v18 h-26 z"/>
-      <path d="M442 90 v8 h8"/>
+      <path d="M300 120 h18 l8 8 v20 h-26 z"/>
+      <path d="M318 120 v8 h8"/>
     </g>
-    <text x="438" y="132" font-size="10.5" fill="#18181b" text-anchor="middle">German ID</text>
-    <text x="438" y="145" font-size="10" fill="#71717a" text-anchor="middle">test dataset</text>
+    <text x="340" y="130" font-size="11.5" fill="#18181b">German ID</text>
+    <text x="340" y="146" font-size="10.5" fill="#71717a">test dataset</text>
   </g>
 
-  <text x="518" y="72" font-size="11.5" fill="#71717a">and every</text>
-  <text x="518" y="88" font-size="11.5" fill="#71717a">other detector</text>
+  <g>
+    <rect x="278" y="184" width="186" height="60" rx="6" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="300" y="210" font-size="11.5" fill="#71717a">every other</text>
+    <text x="300" y="226" font-size="11.5" fill="#71717a">detector's dataset</text>
+  </g>
 
-  <!-- what any hit there means -->
+  <!-- what any hit in those means -->
   <g fill="none" stroke="#d4d4d8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M314 164 V186"/>
-    <path d="M438 150 V186"/>
-    <path d="M314 186 H438"/>
-    <path d="M376 186 V202"/>
-    <path d="M370 196 L376 204 L382 196"/>
+    <path d="M478 54 H506 V214 H478"/>
+    <path d="M506 134 H528"/>
+    <path d="M522 128 L530 134 L522 140"/>
   </g>
-  <text x="376" y="224" font-size="11" fill="#71717a" text-anchor="middle">anything it flags in those is a</text>
-  <text x="376" y="242" font-size="13.5" fill="#18181b" font-weight="600" text-anchor="middle">false positive</text>
+  <text x="538" y="124" font-size="11" fill="#71717a">every hit</text>
+  <text x="538" y="140" font-size="11" fill="#71717a">here is a</text>
+  <text x="538" y="160" font-size="13" fill="#18181b" font-weight="600">false</text>
+  <text x="538" y="176" font-size="13" fill="#18181b" font-weight="600">positive</text>
 </svg>
