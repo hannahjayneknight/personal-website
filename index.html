@@ -143,9 +143,9 @@
 				<p class="proj-meta">Imperial College London, Sept 2022 - Oct 2023</p>
 				<div class="proj-body">
 				<p>Red palm weevil larvae crunch through coconut trees from the inside. By the time the crunching is audible by the human ear on the outside of the tree, it is past saving.</p>
-				<figure class="inline-figure">
-					<img src="/i/permia/trunk.svg" alt="A cutaway of a palm trunk showing larvae tunnels inside while the outside looks intact, with a microphone picking up the sound">
-					<figcaption>The damage is all on the inside, so the only thing left to measure is the sound.</figcaption>
+				<figure class="inline-figure figure-small">
+					<img src="/i/permia/mic-in-tree.jpg" alt="A hand holding the probe microphone against a coconut palm trunk, its red cable trailing away">
+					<figcaption>Putting the microphone into the trunk, Sri Lanka, April 2023.</figcaption>
 				</figure>
 				<p>In a team of five, supervised by Professor Thrishantha Nanayakkara, I worked on a machine learning model that detects the larvae from the sound they make inside the trunk. The project built on top of the work of a PhD student who made a microphone to plug into the tree and collect the sound samples.</p>
 				<p>I owned the data cleaning and preparation scripts: cleaning the samples, splitting them to get more samples out of each recording, producing mel spectrograms, and getting them ready to train on. I then consulted with the engineer building our model training scripts, based on what the cleaning work had shown. The other two engineers put the models in the cloud and built the lambda functions for inference.</p>
@@ -176,7 +176,7 @@
 				<p>My next step was to create a workflow for building the dataset and testing the performance. Starting with 30 prioritised detector types, we achieved a 59% increase in recall, and our feedback led Google's DLP team to change the algorithms of five of their detectors. We also expanded detection to include Brazil's individual taxpayer identification number (CPF) and general registry number (Registro Geral, or RG).</p>
 				<p>To improve the system even more, we started scoring every detector against every other detector's samples, to surface false positives. Despite the improvements in testing, the pass rate fell. I reported the lower number and how we would create better datasets going forward.</p>
 				<figure class="inline-figure">
-					<img src="/i/guard/cross-validation.jpg" alt="Checking whether Dutch BSN numbers appear in the Danish CPR, German ID and all other detector test datasets, to count false positives">
+					<img src="/i/guard/cross-validation.svg" alt="The Dutch BSN detector run against the Danish CPR, German ID and every other detector's test dataset, where any hit is a false positive">
 					<figcaption>The cross-validation check: run every detector against every other detector’s samples, and count what it wrongly flags.</figcaption>
 				</figure>
 				<p>I costed the full fix at roughly 150 to 300 person-days. The organisation chose not to fund it, which meant living with detectors we knew did not meet the bar.</p>

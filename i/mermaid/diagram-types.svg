@@ -43,9 +43,11 @@
     </g>
     <!-- infographic -->
     <g stroke="#a1a1aa" stroke-width="1.5">
-      <path d="M388 150 a20 20 0 1 1 14 19" />
-      <path d="M388 150 L388 130"/>
-      <path d="M412 136 H444 M412 150 H436 M412 164 H444"/>
+      <circle cx="386" cy="150" r="16"/>
+      <circle cx="386" cy="150" r="7"/>
+      <path d="M386 134 V143"/>
+      <path d="M400 142 L393 146"/>
+      <path d="M416 138 H450 M416 150 H442 M416 162 H450"/>
     </g>
     <!-- radial -->
     <g stroke="#a1a1aa" stroke-width="1.5">
