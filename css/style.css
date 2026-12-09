@@ -308,3 +308,22 @@ header.site .mark {
   opacity: 0.45;
   margin-bottom: 18px;
 }
+
+/* --- figures inside the body copy --------------------------------------------- */
+.inline-figure {
+  margin: 28px 0;
+}
+
+.inline-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.inline-figure figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}

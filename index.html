@@ -85,11 +85,18 @@
 				<div class="proj-body">
 				<p>After hearing the same ask in interview after interview, I put forward the case for this project. We went from internal release to GA in six months, with the evals written before launch.</p>
 				<p>Mermaid is a way of describing diagrams as text. For example, <code>A --&gt; B</code> draws a connection between box A and box B, pointing towards box B. Agents can generate the Mermaid diagrams through Miro's MCP server, then the team can view and visually edit them on the board. Finally, an agent will read it back out to implement or keep the codebase in sync.</p>
-				<p><img src="/i/mermaid/example.svg" alt="The Mermaid text A arrow B renders as box A joined by an arrow to box B" style="max-width:620px;width:100%;border-radius:8px;margin:4px 0 8px"></p>
+				<figure class="inline-figure">
+					<img src="/i/mermaid/example.svg" alt="The Mermaid text A arrow B renders as box A joined by an arrow to box B">
+					<figcaption>The text on the left is what an agent writes. The diagram on the right is what lands on the board.</figcaption>
+				</figure>
 				<p>Given the text-based nature of the diagram, even small LLMs can understand them and make precise edits.</p>
 				<p>We could not justify the investment until a competitive risk appeared from Mermaid AI and Excalidraw in January 2026. I supplied the evidence of demand and took ownership from February 2026, as an APM at the start and promoted to PM in July, largely off the back of this project.</p>
 				<p>The first solution review failed and was a lesson in stakeholder alignment. After passing three weeks later, I ran the project through two private betas, a public beta, and to GA. We saw adoption running into five figures in the first fortnight of public beta.</p>
 				<p>The biggest challenge we faced was guiding the LLM to choose the right diagramming tool depending on the task. There are many ways of producing diagrams in Miro: free-form and Mermaid diagrams (under my ownership), and others such as BPMN diagrams, Kanban, charts, Venn, infographics, radial diagrams and more.</p>
+				<figure class="inline-figure">
+					<img src="/i/mermaid/diagram-types.svg" alt="Eight ways to make a diagram in Miro: free-form and Mermaid in black, alongside BPMN, Kanban, charts, Venn, infographics and radial">
+					<figcaption>Eight ways to make a diagram in Miro. The two in black were mine. An agent has to pick one of them from the user’s request alone.</figcaption>
+				</figure>
 				<p>I argued for evals before we built anything, given the initial output of AI was what users would judge us on. The work was split between the team, with me writing a quality pipeline and a 44-case routing suite in Braintrust, built to find failures rather than confirm successes. I prioritised 25 Mermaid diagram types by how often they appear in public GitHub files, as a proxy for what engineers actually draw.</p>
 				<p>I wrote and facilitated the go/no-go myself, and walked in having scored three of my own four exit criteria as missed or unevaluable.</p>
 				<p><strong>I wrote the public guide to it</strong>, including the section being straight about what the beta could not do yet: <a href="https://miro.com/diagramming/what-is-mermaid/">What is Mermaid</a> &bull; <a href="https://miro.com/mermaid/">Mermaid on Miro</a> &bull; <a href="https://miro.com/diagramming/mermaid-diagram/">Diagramming</a></p>
@@ -136,6 +143,10 @@
 				<p class="proj-meta">Imperial College London, Sept 2022 - Oct 2023</p>
 				<div class="proj-body">
 				<p>Red palm weevil larvae crunch through coconut trees from the inside. By the time the crunching is audible by the human ear on the outside of the tree, it is past saving.</p>
+				<figure class="inline-figure">
+					<img src="/i/permia/trunk.svg" alt="A cutaway of a palm trunk showing larvae tunnels inside while the outside looks intact, with a microphone picking up the sound">
+					<figcaption>The damage is all on the inside, so the only thing left to measure is the sound.</figcaption>
+				</figure>
 				<p>In a team of five, supervised by Professor Thrishantha Nanayakkara, I worked on a machine learning model that detects the larvae from the sound they make inside the trunk. The project built on top of the work of a PhD student who made a microphone to plug into the tree and collect the sound samples.</p>
 				<p>I owned the data cleaning and preparation scripts: cleaning the samples, splitting them to get more samples out of each recording, producing mel spectrograms, and getting them ready to train on. I then consulted with the engineer building our model training scripts, based on what the cleaning work had shown. The other two engineers put the models in the cloud and built the lambda functions for inference.</p>
 				<p>We tested it in Sri Lanka in April 2023, where we also ran UX research with growers, <a href="https://www.youtube.com/watch?v=vlIp3KUkP3Q">took part in a podcast</a> and presented to the Coconut Research Institute. The IP was sold to Permia Sensing.</p>
@@ -156,15 +167,21 @@
 				<p class="proj-meta">Associate Product Manager, Miro, Aug 2024 - Aug 2025</p>
 				<div class="proj-body">
 				<p>Employees put a lot of content on shared Miro boards, and some of it should not be there: a passport number pasted into a research note, an API key sitting in a sticky on an architecture diagram. Enterprise Guard finds that content, classifies it and gives administrators the ability to lock it down. It can find hundreds of different types of sensitive content, called detector types.</p>
+				<figure class="inline-figure">
+					<img src="/i/guard/sensitive-content.svg" alt="A board of notes and stickies with two flagged: one holding a passport number, one holding an API key">
+					<figcaption>Most of a board is harmless. The job is finding the two things on it that are not.</figcaption>
+				</figure>
 				<p>My work was on improving the ability to detect sensitive content. We had to find the balance between detecting too much and flagging unnecessarily, and not flagging enough and missing the content it is supposed to catch.</p>
 				<p>When I joined the team the product was less than a year old, and nobody had measured how good the detectors were. I wrote the benchmark down, precision at or above 0.9 and recall at or above 0.7, and published that 26.5% of our detector types met it.</p>
 				<p>My next step was to create a workflow for building the dataset and testing the performance. Starting with 30 prioritised detector types, we achieved a 59% increase in recall, and our feedback led Google's DLP team to change the algorithms of five of their detectors. We also expanded detection to include Brazil's individual taxpayer identification number (CPF) and general registry number (Registro Geral, or RG).</p>
 				<p>To improve the system even more, we started scoring every detector against every other detector's samples, to surface false positives. Despite the improvements in testing, the pass rate fell. I reported the lower number and how we would create better datasets going forward.</p>
+				<figure class="inline-figure">
+					<img src="/i/guard/cross-validation.jpg" alt="Checking whether Dutch BSN numbers appear in the Danish CPR, German ID and all other detector test datasets, to count false positives">
+					<figcaption>The cross-validation check: run every detector against every other detector’s samples, and count what it wrongly flags.</figcaption>
+				</figure>
 				<p>I costed the full fix at roughly 150 to 300 person-days. The organisation chose not to fund it, which meant living with detectors we knew did not meet the bar.</p>
 				</div>
 				<div class="project-media">
-					<img src="/i/guard/cross-validation.jpg" alt="Diagram: checking whether Dutch BSN numbers appear in the Danish CPR, German ID and all other detector test datasets, to count false positives">
-					<div class="media-caption">The cross-validation check: run every detector against every other detector's samples, and count what it wrongly flags.</div>
 					<img src="/i/guard/discovery.svg" class="media-small" alt="Illustration of a magnifying glass over a fingerprint">
 				</div>
 			</div>
