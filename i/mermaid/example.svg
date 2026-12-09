@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" width="620" height="150" font-family="Inter, -apple-system, sans-serif" role="img" aria-label="The Mermaid text A arrow B renders as a box A joined by an arrow to a box B">
+  <rect width="620" height="150" fill="#fbfbfa" rx="8"/>
+
+  <!-- code side -->
+  <rect x="24" y="38" width="226" height="74" rx="6" fill="#18181b"/>
+  <text x="44" y="70" fill="#a1a1aa" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">flowchart LR</text>
+  <text x="44" y="92" fill="#f4f4f5" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">A --&gt; B</text>
+  <text x="24" y="130" fill="#71717a" font-size="11.5">what you write</text>
+
+  <!-- arrow between the two halves -->
+  <path d="M272 75 H308" stroke="#d4d4d8" stroke-width="1.5" fill="none"/>
+  <path d="M304 70 L310 75 L304 80" stroke="#d4d4d8" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- rendered side -->
+  <rect x="332" y="55" width="76" height="40" rx="6" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <text x="370" y="80" fill="#18181b" font-size="14" text-anchor="middle">A</text>
+
+  <path d="M414 75 H488" stroke="#18181b" stroke-width="1.5" fill="none"/>
+  <path d="M482 69 L489 75 L482 81" stroke="#18181b" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="494" y="55" width="76" height="40" rx="6" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <text x="532" y="80" fill="#18181b" font-size="14" text-anchor="middle">B</text>
+
+  <text x="332" y="130" fill="#71717a" font-size="11.5">what lands on the board</text>
+</svg>

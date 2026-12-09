@@ -36,10 +36,10 @@
 			<div class="wrap">
 				<h2 id="projects">Work</h2>
 				<ul class="worklist">
-					<li><button class="project-button" data-target="mermaid"><span class="y">2026</span><span class="t">Mermaid in Miro</span><br><span class="d">Diagramming tooling to bridge the gap between agents, engineers, and other stakeholders. I was sole PM, and took it from user interviews through a failed first solution review to GA on the committed date.</span></button></li>
-					<li><button class="project-button" data-target="founder"><span class="y">2024 - 2026</span><span class="t">Founder, Tinpot</span><br><span class="d">Proactive monitoring of the conditions of shared cars in London pre- and post-booking. I led a team of five, and closed it when the buyers could not pay.</span></button></li>
-					<li><button class="project-button" data-target="guard"><span class="y">2024 - 2025</span><span class="t">Enterprise Guard</span><br><span class="d">Improving the detection of sensitive content (e.g. credit card details) on Miro boards. I wrote the first measured quality bar it ever had.</span></button></li>
-					<li><button class="project-button" data-target="permia"><span class="y">2022 - 2023</span><span class="t">Permia Sensing</span><br><span class="d">An acoustic model to detect infestations in coconut trees, field-tested in Sri Lanka.</span></button></li>
+					<li><button class="project-button" data-target="mermaid"><span class="y">Oct 2025 - Oct 2026</span><span class="t">Mermaid in Miro</span><br><span class="d">Diagramming tooling to bridge the gap between agents, engineers, and other stakeholders. I was sole PM, and took it from user interviews through a failed first solution review to GA on the committed date.</span></button></li>
+					<li><button class="project-button" data-target="founder"><span class="y">July 2023 - April 2026</span><span class="t">Founder, Tinpot</span><br><span class="d">Proactive monitoring of the conditions of shared cars in London pre- and post-booking. I led a team of five, and closed it when the buyers could not pay.</span></button></li>
+					<li><button class="project-button" data-target="guard"><span class="y">Aug 2024 - Aug 2025</span><span class="t">Enterprise Guard</span><br><span class="d">Improving the detection of sensitive content (e.g. credit card details) on Miro boards. I wrote the first measured quality bar it ever had.</span></button></li>
+					<li><button class="project-button" data-target="permia"><span class="y">Sept 2022 - Oct 2023</span><span class="t">Permia Sensing</span><br><span class="d">An acoustic model to detect infestations in coconut trees, field-tested in Sri Lanka.</span></button></li>
 					<li><button class="project-button" data-target="quiznconquer"><span class="y">Now</span><span class="t">Quiz &amp; Conquer</span><br><span class="d">A language game rebuilt for Android and iOS, aimed at making flashcard learning less boring. I direct the agents writing the code and own the design, user research and distribution, with shared tests keeping the iOS, Android and server implementations honest.</span></button></li>
 				</ul>
 			</div>
@@ -81,25 +81,26 @@
 			<div class="wrap">
 				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
 				<h1>Mermaid in Miro</h1>
-				<p class="proj-meta">Product Manager, Miro, 2026</p>
-				<p class="thread-line">Heard the same ask in interview after interview, made the case for it, and shipped it to GA on the committed date, with the evals written before launch.</p>
+				<p class="proj-meta">Associate Product Manager, then Product Manager, Miro, Oct 2025 - Oct 2026</p>
 				<div class="proj-body">
-				<p>Mermaid is a text syntax for diagrams. An agent generates one through Miro's MCP server, the team edits it visually on the board, and an agent reads it back out to keep the codebase in sync. The Mermaid code stays the source of truth throughout.</p>
-				<p>The idea came up again and again in my interviews with engineers, and for a long time we could not justify the investment. I supplied the demand-side evidence and took ownership in February 2026. My first solution review failed. I rebuilt the case, prototyped a renderer over a weekend, and passed three weeks later. From there it ran to GA on the committed date, six months after the first internal release, with me as the sole PM on it. Adoption ran into five figures in the first fortnight.</p>
-				<p>Three decisions I would make again. I replaced the existing free-form tool rather than ship a second one beside it, because the more tools you put in one domain, the worse an LLM gets at choosing between them. I argued for evals before we built anything, then wrote them: a quality pipeline and a 44-case routing suite in Braintrust, built to find failures rather than confirm successes. And I prioritised 25 diagram types by how often they appear in public GitHub files, as a proxy for what engineers actually draw.</p>
+				<p>After hearing the same ask in interview after interview, I put forward the case for this project. We went from internal release to GA in six months, with the evals written before launch.</p>
+				<p>Mermaid is a way of describing diagrams as text. For example, <code>A --&gt; B</code> draws a connection between box A and box B, pointing towards box B. Agents can generate the Mermaid diagrams through Miro's MCP server, then the team can view and visually edit them on the board. Finally, an agent will read it back out to implement or keep the codebase in sync.</p>
+				<p><img src="/i/mermaid/example.svg" alt="The Mermaid text A arrow B renders as box A joined by an arrow to box B" style="max-width:620px;width:100%;border-radius:8px;margin:4px 0 8px"></p>
+				<p>Given the text-based nature of the diagram, even small LLMs can understand them and make precise edits.</p>
+				<p>We could not justify the investment until a competitive risk appeared from Mermaid AI and Excalidraw in January 2026. I supplied the evidence of demand and took ownership from February 2026, as an APM at the start and promoted to PM in July, largely off the back of this project.</p>
+				<p>The first solution review failed and was a lesson in stakeholder alignment. After passing three weeks later, I ran the project through two private betas, a public beta, and to GA. We saw adoption running into five figures in the first fortnight of public beta.</p>
+				<p>The biggest challenge we faced was guiding the LLM to choose the right diagramming tool depending on the task. There are many ways of producing diagrams in Miro: free-form and Mermaid diagrams (under my ownership), and others such as BPMN diagrams, Kanban, charts, Venn, infographics, radial diagrams and more.</p>
+				<p>I argued for evals before we built anything, given the initial output of AI was what users would judge us on. The work was split between the team, with me writing a quality pipeline and a 44-case routing suite in Braintrust, built to find failures rather than confirm successes. I prioritised 25 Mermaid diagram types by how often they appear in public GitHub files, as a proxy for what engineers actually draw.</p>
 				<p>I wrote and facilitated the go/no-go myself, and walked in having scored three of my own four exit criteria as missed or unevaluable.</p>
-				<p><strong>I wrote the public guide to it</strong>, including the section being straight about what the beta could not do yet:
-								<a href="https://miro.com/diagramming/what-is-mermaid/" class="color-heading op-7">What is Mermaid</a> &bull;
-								<a href="https://miro.com/mermaid/" class="color-heading op-7">Mermaid on Miro</a> &bull;
-								<a href="https://miro.com/diagramming/mermaid-diagram/" class="color-heading op-7">Diagramming</a></p>
+				<p><strong>I wrote the public guide to it</strong>, including the section being straight about what the beta could not do yet: <a href="https://miro.com/diagramming/what-is-mermaid/">What is Mermaid</a> &bull; <a href="https://miro.com/mermaid/">Mermaid on Miro</a> &bull; <a href="https://miro.com/diagramming/mermaid-diagram/">Diagramming</a></p>
 				</div>
 				<div class="project-media">
 					<iframe class="youtube-player" src="https://www.youtube.com/embed/IZIsvNLguc4" title="Mermaid in Miro: GA demo" allowfullscreen></iframe>
-						<div class="media-caption">The GA demo.</div>
-						<video src="/i/mermaid/intro.mp4" poster="/i/mermaid/intro.jpg" autoplay muted loop playsinline></video>
-						<div class="media-caption">Code in, diagram out, with the code still the source of truth.</div>
-						<video src="/i/mermaid/free-form.mp4" poster="/i/mermaid/free-form.jpg" autoplay muted loop playsinline></video>
-						<div class="media-caption">Switching to free form to edit with the team.</div>
+					<div class="media-caption">The GA demo.</div>
+					<video src="/i/mermaid/intro.mp4" poster="/i/mermaid/intro.jpg" autoplay muted loop playsinline></video>
+					<div class="media-caption">Code in, diagram out, with the code still the source of truth.</div>
+					<video src="/i/mermaid/free-form.mp4" poster="/i/mermaid/free-form.jpg" autoplay muted loop playsinline></video>
+					<div class="media-caption">Switching to free form to edit with the team.</div>
 				</div>
 			</div>
 		</section>
@@ -107,24 +108,24 @@
 			<div class="wrap">
 				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
 				<h1>Founder, Tinpot</h1>
-				<p class="proj-meta">2024 - 2026</p>
-				<p class="thread-line">Built the whole thing with a team of five, tested it with a real customer, and made the call to close it myself.</p>
+				<p class="proj-meta">July 2023 - April 2026</p>
 				<div class="proj-body">
-				<p>I spun Tinpot out of my master's project with a £50k Innovate UK grant and ran it part-time alongside Miro. I led a team of five to build vehicle damage-detection models, a detector for AI-generated images, a mobile app, a web platform and an API, on budget.</p>
-				<p>The models reached 84.7% to 94.3% hold-out accuracy at about $0.005 an image on serverless AWS. That cost is modelled, not measured at volume. Hiyacar piloted it on 33,000 images over six weeks: integration took half a day, and their claims manager saved 2 to 5 minutes on each 5 to 10 minute review.</p>
-				<p>We specced and built a mini-HPC with two RTX 5090s so we could train in house instead of renting GPUs by the hour.</p>
-				<p>Then the buyers could not buy. Hiyacar could budget £520 a year. Turo wanted cost estimation on top and more than twelve months of procurement. I pivoted to van fleets and secured a courier data partner, then closed the company, because it needed full-time commitment and I was not committed enough to the problem to give that. My next company will be built on an idea I cannot see the world without.</p>
+				<p>For my Master's I was interested in lowering the barriers to entry for shared cars in London. Damage and mess were two of those barriers, and both looked solvable with technology.</p>
+				<p>I spun Tinpot out of that project with a £50k Innovate UK grant and ran it part-time alongside Miro. I led a team of five to improve the vehicle damage-detection models from my Master's, and build a detector for AI-generated images, a mobile app, a web platform and an API.</p>
+				<p>The models reached 84.7% to 94.3% hold-out accuracy at about $0.005 an image on serverless AWS. Hiyacar piloted it on 33,000 images over six weeks: integration took half a day, and their claims manager saved 3.5 minutes on each 7.5 minute review, roughly half on average.</p>
+				<p>We specced and built a mini-HPC with two RTX 5090s so we could train in house instead of renting GPUs by the hour. Training went from hours to minutes.</p>
+				<p>The lesson I learned too late was that the buyers could not buy, because their industry was struggling. Hiyacar could budget £520 a year and Turo wanted cost estimation on top of twelve months of procurement. I pivoted to van fleets and secured a courier data partner, then closed the company, because it needed full-time commitment and I was not committed enough to the problem to give that. My next company will be for a bigger market than this niche one, it will require 100% commitment, and be built to solve a problem I cannot imagine the world not solving.</p>
 				</div>
 				<div class="project-media">
 					<img src="/i/founder/report-dashboard.jpg" alt="Tinpot Vision inspection report in the web platform">
-						<div class="media-caption">An inspection report on the platform for claims managers.</div>
-						<div class="media-grid">
-							<img src="/i/founder/app-trip.jpg" alt="Trip detail in the mobile app">
-							<img src="/i/founder/app-photos.jpg" alt="Check-in photo checklist in the mobile app">
-							<img src="/i/founder/app-capture.jpg" class="span-all" alt="Guided camera capture with a vehicle outline">
-						</div>
-						<img src="/i/founder/mini-hpc.jpg" alt="The two-GPU training machine built in house">
-						<div class="media-caption">The training machine, two RTX 5090s.</div>
+					<div class="media-caption">An inspection report on the platform for claims managers.</div>
+					<div class="media-grid">
+						<img src="/i/founder/app-trip.jpg" alt="Trip detail in the mobile app">
+						<img src="/i/founder/app-photos.jpg" alt="Check-in photo checklist in the mobile app">
+						<img src="/i/founder/app-capture.jpg" class="span-all" alt="Guided camera capture with a vehicle outline">
+					</div>
+					<img src="/i/founder/mini-hpc.jpg" alt="The two-GPU training machine built in house">
+					<div class="media-caption">The training machine, two RTX 5090s.</div>
 				</div>
 			</div>
 		</section>
@@ -132,20 +133,19 @@
 			<div class="wrap">
 				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
 				<h1>Permia Sensing</h1>
-				<p class="proj-meta">Imperial College London, 2022 - 2023</p>
-				<p class="thread-line">Took a model out of the lab and to the people who would have to live with it.</p>
+				<p class="proj-meta">Imperial College London, Sept 2022 - Oct 2023</p>
 				<div class="proj-body">
-				<p>Red palm weevil larvae eat a coconut tree from the inside. By the time the damage shows on the outside the tree is usually past saving, so the detection has to happen while there is nothing to see.</p>
-				<p>In a team of five, supervised by Professor Thrishantha Nanayakkara, I worked on a machine learning model that detects the larvae from the sound they make inside the trunk. We tested it in Sri Lanka in April 2023, where we also ran UX research with growers,
-								<a href="https://www.youtube.com/watch?v=vlIp3KUkP3Q" class="color-heading op-7">took part in a podcast</a>
-								and presented to the Coconut Research Institute. The IP was sold to Permia Sensing.</p>
-				<p>It was the first time I had taken a model to the people who would have to live with it, and the field trip changed what we thought the hard part was.</p>
+				<p>Red palm weevil larvae crunch through coconut trees from the inside. By the time the crunching is audible by the human ear on the outside of the tree, it is past saving.</p>
+				<p>In a team of five, supervised by Professor Thrishantha Nanayakkara, I worked on a machine learning model that detects the larvae from the sound they make inside the trunk. The project built on top of the work of a PhD student who made a microphone to plug into the tree and collect the sound samples.</p>
+				<p>I owned the data cleaning and preparation scripts: cleaning the samples, splitting them to get more samples out of each recording, producing mel spectrograms, and getting them ready to train on. I then consulted with the engineer building our model training scripts, based on what the cleaning work had shown. The other two engineers put the models in the cloud and built the lambda functions for inference.</p>
+				<p>We tested it in Sri Lanka in April 2023, where we also ran UX research with growers, <a href="https://www.youtube.com/watch?v=vlIp3KUkP3Q">took part in a podcast</a> and presented to the Coconut Research Institute. The IP was sold to Permia Sensing.</p>
+				<p>It was the first time I had taken a model to the real world, and the field trip changed what we thought the hard part was.</p>
 				</div>
 				<div class="project-media">
 					<img src="/i/permia/field-1.jpg" alt="Field testing on a coconut plantation in Sri Lanka">
-						<img src="/i/permia/field-2.jpg" alt="Recording acoustic data from a palm trunk">
-						<img src="/i/permia/field-3.jpg" alt="Working with growers in the field">
-						<img src="/i/permia/field-4.jpg" alt="The team in Sri Lanka">
+					<img src="/i/permia/field-2.jpg" alt="Recording acoustic data from a palm trunk">
+					<img src="/i/permia/field-3.jpg" alt="Working with growers in the field">
+					<img src="/i/permia/field-4.jpg" alt="The team in Sri Lanka">
 				</div>
 			</div>
 		</section>
@@ -153,17 +153,18 @@
 			<div class="wrap">
 				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
 				<h1>Enterprise Guard</h1>
-				<p class="proj-meta">Associate Product Manager, Miro, 2025 - 2026</p>
-				<p class="thread-line">Made a security product measurable, then made the test honest even when it made my own number fall.</p>
+				<p class="proj-meta">Associate Product Manager, Miro, Aug 2024 - Aug 2025</p>
 				<div class="proj-body">
-				<p>Employees put a lot of content on shared Miro boards, and some of it should not be there: a passport number pasted into a research note, an API key sitting in an architecture diagram. Enterprise Guard finds that content, classifies it and gives administrators something to do about it. It runs on a library of detectors, roughly a hundred of them, one per kind of sensitive thing.</p>
-				<p>A detector has two ways to fail. Too loose and it flags thousands of harmless things until the administrator stops reading the alerts. Too tight and it misses the thing it exists to catch. My first contribution was not fixing the detectors, it was establishing that nobody knew how good they were. I wrote the benchmark down, precision at or above 0.9 and recall at or above 0.7, and published that 26.5% of our detector types met it.</p>
-				<p>Then I backed a change that made my own number worse. An engineer proposed scoring every detector against every other detector's samples, which surfaces false positives the old harness could not see. Keeping the old scores would have been simpler, and someone said so. The measured pass rate fell and I reported the lower number. The system had not got worse. The test had got honest.</p>
-				<p>Where the work got unusual was the sourcing. Two commercial security products contradicted each other on a national driving licence checksum, so I built a per-detector reference from government documentation rather than blogs, and worked with Google's DLP team on the detectors themselves. Where a specification was not published anywhere, I filed Freedom of Information requests with two national governments. One refused on security grounds, so I reverse-engineered the behaviour and fixed that detector with a trigger-word rule instead. The other sent the official checksum, and that detector went on to pass.</p>
-				<p>I also argued that the capability should stop being described as AI, because it was pattern matching rather than a model. That took two months to land.</p>
-				<p>The initiative ended because I costed the full fix at roughly 150 to 300 person-days and the organisation chose not to fund it. I would still cost it the same way. In the same period I shipped Brazil's LGPD data-residency label, twelve weeks after joining and in 28 days, on the date I had committed to.</p>
+				<p>Employees put a lot of content on shared Miro boards, and some of it should not be there: a passport number pasted into a research note, an API key sitting in a sticky on an architecture diagram. Enterprise Guard finds that content, classifies it and gives administrators the ability to lock it down. It can find hundreds of different types of sensitive content, called detector types.</p>
+				<p>My work was on improving the ability to detect sensitive content. We had to find the balance between detecting too much and flagging unnecessarily, and not flagging enough and missing the content it is supposed to catch.</p>
+				<p>When I joined the team the product was less than a year old, and nobody had measured how good the detectors were. I wrote the benchmark down, precision at or above 0.9 and recall at or above 0.7, and published that 26.5% of our detector types met it.</p>
+				<p>My next step was to create a workflow for building the dataset and testing the performance. Starting with 30 prioritised detector types, we achieved a 59% increase in recall, and our feedback led Google's DLP team to change the algorithms of five of their detectors. We also expanded detection to include Brazil's individual taxpayer identification number (CPF) and general registry number (Registro Geral, or RG).</p>
+				<p>To improve the system even more, we started scoring every detector against every other detector's samples, to surface false positives. Despite the improvements in testing, the pass rate fell. I reported the lower number and how we would create better datasets going forward.</p>
+				<p>I costed the full fix at roughly 150 to 300 person-days. The organisation chose not to fund it, which meant living with detectors we knew did not meet the bar.</p>
 				</div>
 				<div class="project-media">
+					<img src="/i/guard/cross-validation.jpg" alt="Diagram: checking whether Dutch BSN numbers appear in the Danish CPR, German ID and all other detector test datasets, to count false positives">
+					<div class="media-caption">The cross-validation check: run every detector against every other detector's samples, and count what it wrongly flags.</div>
 					<img src="/i/guard/discovery.svg" class="media-small" alt="Illustration of a magnifying glass over a fingerprint">
 				</div>
 			</div>
@@ -173,30 +174,30 @@
 				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
 				<h1>Quiz &amp; Conquer</h1>
 				<p class="proj-meta">In development, Android and iOS</p>
-				<p class="thread-line">A game I built to learn languages, now rebuilt for Android and iOS with AI agents doing much of the coding.</p>
 				<div class="proj-body">
-				<p>Thirty-six tiles, four players, sixty seconds. Answer your word correctly and you take a tile next to the ones you already hold. Most tiles when the clock stops wins.</p>
+				<p>A game I built to learn languages, now rebuilt for Android and iOS with AI agents doing much of the coding.</p>
+				<p>The aim of the game is to win as many tiles on the board in 60 seconds. You win tiles by correctly translating the question, and you have three opponents also racing to translate theirs.</p>
 				<p>I built the first version at university because I wanted to learn French, and then German, and flashcards bored me. It was a single-file web app with no accounts and no progression. I am rebuilding it now as native Android and iOS apps, which is mostly an exercise in agentic development, and user acquisition.</p>
-				<p>Underneath, a Leitner spaced-repetition scheduler picks your words out of your own review log, and the computer opponents are tuned from that same log towards a roughly 65% player win rate, narrowly, so the games stay close enough to be worth playing. Ten languages ship with the build, all the way to A2. Arabic, Korean and Ukrainian open with an alphabet level, taught the way the scripts are actually taught.</p>
-				<p>The rules live in one place. Kotlin, Swift and the JavaScript server all run against the same JSON fixtures, 1,363 checks at the last count, so no implementation can quietly change a rule without changing the fixture first.</p>
-				<p>The custom keyboard is the thing I was most wrong about. I built one with no autocorrect, no suggestion strip, and only the characters the content needs. Every family tester reached for the keys they already knew and none of them found the setting. The system keyboard is the default now.</p>
-				<p><strong>Testing:</strong> Android is on Google Play closed testing and iOS is going to TestFlight. If you would like to be part of it, send your Google Play email or iCloud email to <a href="mailto:hannah@tinpot.co.uk?subject=Quiz%20%26%20Conquer%20testing" class="color-heading op-7">hannah@tinpot.co.uk</a>.</p>
+				<p>Underneath, a Leitner spaced-repetition scheduler picks your words out of your own review log, and the computer opponents are tuned from that same log towards a roughly 65% player win rate, narrowly, so the games stay close enough to be worth playing.</p>
+				<p>The app currently supports ten languages to A2 level: Danish, Dutch, French, German, Italian, Korean, Levantine Arabic, Spanish, Swedish and Ukrainian. These languages were chosen as they are the ones my testers are actively learning. Arabic, Korean and Ukrainian open with an alphabet level, and AI created the courses from either official language course content or frequency of words found online.</p>
+				<p>I was wrong about building a custom keyboard for the game - users notice straight away when the subtleties of their phone's keyboard are gone. Right now, the app is good for reinforcing vocab users know 80% of the time. I am currently improving the app's ability to build up vocab from scratch.</p>
+				<p><strong>Testing:</strong> Android is on Google Play closed testing and iOS is going to TestFlight. If you would like to be part of it, send your Google Play email or iCloud email to <a href="mailto:hannah@tinpot.co.uk?subject=Quiz%20%26%20Conquer%20testing">hannah@tinpot.co.uk</a>.</p>
 				</div>
 				<div class="project-media">
 					<video src="/i/qnc/qc_01_correct_wins_tile.mp4" autoplay muted loop playsinline></video>
-						<div class="media-caption">A correct answer takes an adjacent tile.</div>
-						<video src="/i/qnc/qc_02_wrong_loses_tile.mp4" autoplay muted loop playsinline></video>
-						<div class="media-caption">A wrong one costs a life, and shows you the answer.</div>
-						<video src="/i/qnc/qc_03_win_the_game.mp4" autoplay muted loop playsinline></video>
-						<div class="media-caption">Most tiles when the clock stops wins.</div>
-						<div class="media-grid cols-3">
-							<img src="/i/qnc/home.jpg" alt="Home screen with the current unit and progress">
-							<img src="/i/qnc/units.jpg" alt="The units screen showing a structured course">
-							<img src="/i/qnc/game-choose.jpg" alt="A round in multiple-choice mode">
-							<img src="/i/qnc/game-type.jpg" alt="A round in typing mode">
-							<img src="/i/qnc/alphabet-arabic.jpg" alt="An Arabic alphabet round">
-							<img src="/i/qnc/rtl-arabic.jpg" alt="The units screen mirrored for right-to-left Arabic">
-						</div>
+					<div class="media-caption">A correct answer takes an adjacent tile.</div>
+					<video src="/i/qnc/qc_02_wrong_loses_tile.mp4" autoplay muted loop playsinline></video>
+					<div class="media-caption">A wrong one costs a life, and shows you the answer.</div>
+					<video src="/i/qnc/qc_03_win_the_game.mp4" autoplay muted loop playsinline></video>
+					<div class="media-caption">Most tiles when the clock stops wins.</div>
+					<div class="media-grid cols-3">
+						<img src="/i/qnc/home.jpg" alt="Home screen with the current unit and progress">
+						<img src="/i/qnc/units.jpg" alt="The units screen showing a structured course">
+						<img src="/i/qnc/game-choose.jpg" alt="A round in multiple-choice mode">
+						<img src="/i/qnc/game-type.jpg" alt="A round in typing mode">
+						<img src="/i/qnc/alphabet-arabic.jpg" alt="An Arabic alphabet round">
+						<img src="/i/qnc/rtl-arabic.jpg" alt="The units screen mirrored for right-to-left Arabic">
+					</div>
 				</div>
 			</div>
 		</section>
