@@ -4,5 +4,6 @@ node_modules/
 # Private career material. This repository is public - none of this belongs in it.
 .claude/
 Career narrative*.md
+thoughts-backlog.md
 *.pdf
 *.csv
