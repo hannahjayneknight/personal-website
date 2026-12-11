@@ -1,458 +1,247 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 	<head>
-		<meta charset="utf-8" >
+		<meta charset="utf-8">
 		<title>Hannah Jayne Knight</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link rel="icon" type="image/png" href="i/favicon.png"/>
-		<!-- Google Fonts -->
-		<link href="https://fonts.googleapis.com/css?family=Inter:100,200,300,400,600,500,700,800,900|Inter:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-		
-		<!-- Bootstrap 4.3.1 CSS -->
-		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-
-		<!-- Startup 3 CSS (Styles for all blocks) -->
-		<link href="css/style.css" rel="stylesheet" />
-
-		<!-- jQuery 3.3.1 -->
-		<script type="text/javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
-	</head> 
+		<meta name="description" content="Hannah Jayne Knight - product manager and former founder working on AI agents, evals, computer vision and robotics. Building towards her next company.">
+		<link rel="icon" type="image/png" href="/i/favicon.png">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet">
+		<link href="css/style.css" rel="stylesheet">
+		<script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+	</head>
 	<body>
-		<!-- HOME -->
-
-
-		<!-- Navigation -->
-		<nav class="pt-30 pb-30 bg-light lh-40 text-center navigation_8">
-			<div class="container px-xl-0">
-				<div class="row align-items-center">
-					<div class="col-lg-5 text-lg-left">
-						<img src="/i/favicon.png" width="50px" >
-						<a id="name" class="link logo color-main ml-10">HANNAH JAYNE KNIGHT</a>						
-					</div>
-					<div class="col-md-1"></div>
-					<div class="Home col-lg-6">
-						<div class="row justify-content-center">
-							
-							<a id="projects-link" href="#Projects" class="link f-18 mr-20 color-main"><strong>Projects</strong></a>
-							<a href="#About me" class="link f-18 mr-20 color-main"><strong>About me</strong></a>
-							<a href="#Contact me" class="link f-18 mr-20 color-main"><strong>Contact me</strong></a>
-							<!-- 
-							<a href="#Education" class="link f-18 mr-20 color-main"><strong>Education</strong></a>
-							<a href="#Employment history" class="link f-18 mr-20 color-main"><strong>Employment history</strong></a>
-							<a href="#Positions of responsibility" class="link f-18 mr-20 color-main"><strong>Positions of responsibility</strong></a>
-							<a href="#Awards" class="link f-18 mr-20 color-main"><strong>Awards</strong></a>
-							<a href="#Essays" class="link f-18 mr-20 color-main"><strong>Essays</strong></a> -->
-						</div>
-					</div>
+		<div class="wrap">
+			<header class="site Home">
+				<img class="mark" src="/i/favicon.png" alt="">
+				<div>
+					<a id="name" class="name" href="#">Hannah Jayne Knight</a>
+					<span class="role">Product manager and former founder</span>
 				</div>
+			</header>
+		</div>
+
+		<section class="Home">
+			<div class="wrap intro">
+				<p class="thesis">I enjoy starting with messy context, forming a hypothesis and then building something to solve human problems.</p>
+				<p>Recently I've been building a diagramming tool for both humans and agents at Miro, but before that I worked on computer vision and robotics. I'm good at explaining hard things simply, building end to end, writing evals, measuring what is working, and sharing results authentically (good and bad).</p>
+				<p>I'm currently looking for roles or ventures that will challenge me and where I get to help bring something new into the world.</p>
 			</div>
-		</nav>
+		</section>
 
-		<section class="Home pt-100 pb-100 bg-light">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-2">
-						<div id="Projects" class="pb-15 color-heading f-22 medium op-7"><div>Projects</div></div>
-					</div>
-					<div class="col-md-1"></div>
+		<section class="Home">
+			<div class="wrap">
+				<h2 id="projects">Work</h2>
+				<ul class="worklist">
+					<li><button class="project-button" data-target="mermaid"><span class="y">Oct 2025 - Oct 2026</span><span class="t">Mermaid in Miro</span><br><span class="d">Diagramming tooling to bridge the gap between agents, engineers, and other stakeholders. I was sole PM, and took it from user interviews through a failed first solution review to GA on the committed date.</span></button></li>
+					<li><button class="project-button" data-target="founder"><span class="y">July 2023 - April 2026</span><span class="t">Founder, Tinpot</span><br><span class="d">Proactive monitoring of the conditions of shared cars in London pre- and post-booking. I led a team of five, and closed it when the buyers could not pay.</span></button></li>
+					<li><button class="project-button" data-target="guard"><span class="y">Aug 2024 - Aug 2025</span><span class="t">Enterprise Guard</span><br><span class="d">Improving the detection of sensitive content (e.g. credit card details) on Miro boards. I wrote the first measured quality bar it ever had.</span></button></li>
+					<li><button class="project-button" data-target="permia"><span class="y">Sept 2022 - Oct 2023</span><span class="t">Permia Sensing</span><br><span class="d">An acoustic model to detect infestations in coconut trees, field-tested in Sri Lanka.</span></button></li>
+					<li><button class="project-button" data-target="quiznconquer"><span class="y">Now</span><span class="t">Quiz &amp; Conquer</span><br><span class="d">A language game rebuilt for Android and iOS, aimed at making flashcard learning less boring. I direct the agents writing the code and own the design, user research and distribution, with shared tests keeping the iOS, Android and server implementations honest.</span></button></li>
+				</ul>
+			</div>
+		</section>
 
-					<div class="col-md-9">
-						<!-- Row 0 -->
-						<div class="row p-2">
-							<!-- Permia -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/IMG_8118.JPG" class="img-fluid" >
-									<span class="image__overlay" class="img-fluid">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">Permia Sensing</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
-							
+		<section class="Home">
+			<div class="wrap">
+				<h2 id="earlier">Previous highlights</h2>
+				<ul class="worklist">
+					<li><div class="row-static"><span class="y">2022</span><span class="t">Commend, DESIRE Award</span><br><span class="d">Imperial College London Design Engineering's most prestigious prize, with the Amazon Protection Foundation. The project was about building for future problems by judging on how technology would evolve to solve it.</span></div></li>
+					<li><div class="row-static"><span class="y">2022</span><span class="t">A GUI for a KUKA medical robot</span><br><span class="d">A prototype of a device to attach to KUKA's medical robot and support sales and safety.</span></div></li>
+					<li><div class="row-static"><span class="y">2021</span><span class="t">Robotics Society Hackathon winner</span><br><span class="d">A physical board game for households kept apart by lockdown, designed in a weekend with Sam Foong.</span></div></li>
+				</ul>
+			</div>
+		</section>
 
-							<!-- Master's -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/dirty_car_cropped.jpg" class="img-fluid" >
-									<span class="image__overlay">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">Master's Project</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
+		<section class="Home">
+			<div class="wrap">
+				<h2 id="thoughts">Thoughts</h2>
+				<ul class="thought-list" id="thought-list">
+					<li class="thought-status">Loading...</li>
+				</ul>
+			</div>
+		</section>
 
-
-						</div>
-
-						<!-- Row 1 -->
-						<div class="row p-2">
-							<!-- Commend -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/commend.png" class="img-fluid" >
-									<span class="image__overlay" class="img-fluid">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">Commend</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
-							
-
-							<!-- QnC -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/QnC2.png" class="img-fluid" >
-									<span class="image__overlay">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">Quiz n Conquer</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
-
-
-						</div>
-
-						<!-- Row 2 -->
-						<div class="row p-2">
-
-							<!-- Robotics hackathon -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/game.gif" class="img-fluid" >
-									<span class="image__overlay" class="img-fluid">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">A Physical Multiplayer Board Game For Socially Distanced Households</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
-
-							<!-- Eng change -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/engchange2.png" class="img-fluid" >
-									<span class="image__overlay" class="img-fluid">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">Engineering Change Computing Project</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
-							
-						</div>
-						
-
-						<!-- Row 4 -->
-						<div class="row p-2">
-
-							<!-- POSE -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/POSE.png" class="img-fluid" >
-									<span class="image__overlay" class="img-fluid">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">POSE</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
-
-							<!-- An Ode to Cardboard -->
-							<div class="col my-auto">
-								<button class="project-button">
-									<img src="/i/project-buttons/O2C2.png" class="img-fluid" >
-									<span class="image__overlay">
-										<h1 id="project-button-title" class="pb-10 f-14 bold text-uppercase text-center" style="margin:0;padding:0">An Ode To Cardboard</h1>
-										<h2 id="project-button-arrow" class="pb-10 f-14" style="margin:0;padding:0">→</h2>
-									</span>
-								</button>
-							</div>
-
-						</div> 
-
-					</div>
-
+		<section class="Home section-last">
+			<div class="wrap">
+				<h2 id="about">About</h2>
+				<div class="intro">
+					<img class="about-photo" src="/i/me-about.jpg" alt="Hannah Jayne Knight">
+					<p>I grew up in Berkhamsted, a market town 30 minutes from Euston. Drawn to maths, physics and human-centred design, I studied Design Engineering MEng at Imperial College London. After stints in Augsburg and Amsterdam, I'm now based in Sheffield, and I'm moving back to London in 2027.</p>
+					<p>I'll happily talk about design, innovation or entrepreneurship. If you're interested in Hungarian Vizslas, micro cars in Amsterdam, great hikes, chair design, or another niche topic you'd like to share, send me a message!</p>
+					<p>Swimming is my therapy. I'm also learning tennis, and I love hosting food and drink gatherings for friends and family.</p>
 				</div>
 			</div>
 		</section>
 
-		<section class="Home pt-100 pb-100 bg-light ">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-2">
-						<div id="About me" class="pb-15 color-heading f-22 medium op-7"><div>About me</div></div>
-						
-					</div>
-					<div class="col-md-1"></div>
-					<div class="col-md-9">
-						<div class="pb-15 color-heading text-adaptive">
-							
-							I am a recent First Class graduate of Design Engineering MEng at Imperial College London, priding myself in both my technical ability as well as my understanding of user experience design. My experience working in teams means I can effectively communicate, including across different engineering disciplines, to aid in the smooth running of projects.<br><br> 
-
-							In my free time, I like to push myself physically, setting personal running records and achieving calisthenics challenges. I enjoy exploring new places and learning about different cultures, then cooking the food I have discovered for my friends and family.<br><br> 
-						
-							This website was built from scratch (<a href="https://github.com/hannahjayneknight/personal-website" class="pb-15 color-heading op-7 mr-0">GitHub</a>) using jQuery and Bootstrap.
-						
-						</div>
-						
-					</div>
+		<section id="mermaid" class="Project">
+			<div class="wrap">
+				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
+				<h1>Mermaid in Miro</h1>
+				<p class="proj-meta">Associate Product Manager, then Product Manager, Miro, Oct 2025 - Oct 2026</p>
+				<div class="proj-body">
+				<p>After hearing the same ask in interview after interview, I put forward the case for this project. We went from internal release to GA in six months, with the evals written before launch.</p>
+				<p>Mermaid is a way of describing diagrams as text. For example, <code>A --&gt; B</code> draws a connection between box A and box B, pointing towards box B. Agents can generate the Mermaid diagrams through Miro's MCP server, then the team can view and visually edit them on the board. Finally, an agent will read it back out to implement or keep the codebase in sync.</p>
+				<figure class="inline-figure">
+					<img src="/i/mermaid/example.svg" alt="The Mermaid text A arrow B renders as box A joined by an arrow to box B">
+					<figcaption>The text on the left is what an agent writes. The diagram on the right is what lands on the board.</figcaption>
+				</figure>
+				<p>Given the text-based nature of the diagram, even small LLMs can understand them and make precise edits.</p>
+				<p>We could not justify the investment until a competitive risk appeared from Mermaid AI and Excalidraw in January 2026. I supplied the evidence of demand and took ownership from February 2026, as an APM at the start and promoted to PM in July, largely off the back of this project.</p>
+				<p>The first solution review failed and was a lesson in stakeholder alignment. After passing three weeks later, I ran the project through two private betas, a public beta, and to GA. We saw adoption running into five figures in the first fortnight of public beta.</p>
+				<p>The biggest challenge we faced was guiding the LLM to choose the right diagramming tool depending on the task. There are many ways of producing diagrams in Miro: free-form and Mermaid diagrams (under my ownership), and others such as BPMN diagrams, Kanban, charts, Venn, infographics, radial diagrams and more.</p>
+				<figure class="inline-figure">
+					<img src="/i/mermaid/diagram-types.svg" alt="Eight ways to make a diagram in Miro: free-form and Mermaid in black, alongside BPMN, Kanban, charts, Venn, infographics and radial">
+					<figcaption>Eight ways to make a diagram in Miro. The two in black were mine. An agent has to pick one of them from the user’s request alone.</figcaption>
+				</figure>
+				<p>I argued for evals before we built anything, given the initial output of AI was what users would judge us on. The work was split between the team, with me writing a quality pipeline and a 44-case routing suite in Braintrust, built to find failures rather than confirm successes. I prioritised 25 Mermaid diagram types by how often they appear in public GitHub files, as a proxy for what engineers actually draw.</p>
+				<p>I wrote and facilitated the go/no-go myself, and walked in having scored three of my own four exit criteria as missed or unevaluable.</p>
+				<p><strong>I wrote the public guide to it</strong>, including the section being straight about what the beta could not do yet: <a href="https://miro.com/diagramming/what-is-mermaid/">What is Mermaid</a> &bull; <a href="https://miro.com/mermaid/">Mermaid on Miro</a> &bull; <a href="https://miro.com/diagramming/mermaid-diagram/">Diagramming</a></p>
+				</div>
+				<div class="project-media">
+					<iframe class="youtube-player" src="https://www.youtube.com/embed/IZIsvNLguc4" title="Mermaid in Miro: GA demo" allowfullscreen></iframe>
+					<div class="media-caption">The GA demo.</div>
+					<video src="/i/mermaid/intro.mp4" poster="/i/mermaid/intro.jpg" autoplay muted loop playsinline></video>
+					<div class="media-caption">Code in, diagram out, with the code still the source of truth.</div>
+					<video src="/i/mermaid/free-form.mp4" poster="/i/mermaid/free-form.jpg" autoplay muted loop playsinline></video>
+					<div class="media-caption">Switching to free form to edit with the team.</div>
 				</div>
 			</div>
 		</section>
-
-		<section class="Home pt-100 pb-100 bg-light ">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-2">
-						<div id="Contact me" class="pb-15 color-heading f-22 medium op-7"><div>Contact me</div></div>
-						
+		<section id="founder" class="Project">
+			<div class="wrap">
+				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
+				<h1>Founder, Tinpot</h1>
+				<p class="proj-meta">July 2023 - April 2026</p>
+				<div class="proj-body">
+				<p>For my Master's I was interested in lowering the barriers to entry for shared cars in London. Damage and mess were two of those barriers, and both looked solvable with technology.</p>
+				<p>I spun Tinpot out of that project with a £50k Innovate UK grant and ran it part-time alongside Miro. I led a team of five to improve the vehicle damage-detection models from my Master's, and build a detector for AI-generated images, a mobile app, a web platform and an API.</p>
+				<p>The models reached 84.7% to 94.3% hold-out accuracy at about $0.005 an image on serverless AWS. Hiyacar piloted it on 33,000 images over six weeks: integration took half a day, and their claims manager saved 3.5 minutes on each 7.5 minute review, roughly half on average.</p>
+				<p>We specced and built a mini-HPC with two RTX 5090s so we could train in house instead of renting GPUs by the hour. Training went from hours to minutes.</p>
+				<p>The lesson I learned too late was that the buyers could not buy, because their industry was struggling. Hiyacar could budget £520 a year and Turo wanted cost estimation on top of twelve months of procurement. I pivoted to van fleets and secured a courier data partner, then closed the company, because it needed full-time commitment and I was not committed enough to the problem to give that. My next company will be for a bigger market than this niche one, it will require 100% commitment, and be built to solve a problem I cannot imagine the world not solving.</p>
+				</div>
+				<div class="project-media">
+					<img src="/i/founder/report-dashboard.jpg" alt="Tinpot Vision inspection report in the web platform">
+					<div class="media-caption">An inspection report on the platform for claims managers.</div>
+					<div class="media-grid">
+						<img src="/i/founder/app-trip.jpg" alt="Trip detail in the mobile app">
+						<img src="/i/founder/app-photos.jpg" alt="Check-in photo checklist in the mobile app">
+						<img src="/i/founder/app-capture.jpg" class="span-all" alt="Guided camera capture with a vehicle outline">
 					</div>
-					<div class="col-md-1"></div>
-					<div class="col-md-9">
-						<div class="pb-15 color-heading text-adaptive">
-							
-						<strong>Person email:</strong> hannah@tinpot.co.uk • <strong>University email: </strong>mjk119@imperial.ac.uk <br><br> 
-						
-						<a href="https://github.com/hannahjayneknight" class="pb-15 color-heading op-7 mr-0">GitHub</a> <br><br> 
-						
-						<a href="https://www.linkedin.com/in/hannah-knight-78204819b/" class="pb-15 color-heading op-7 mr-0">LinkedIn</a>
-
-						</div>
-						
-					</div>
+					<img src="/i/founder/mini-hpc.jpg" alt="The two-GPU training machine built in house">
+					<div class="media-caption">The training machine, two RTX 5090s.</div>
 				</div>
 			</div>
 		</section>
-
-
-
-
-
-
-
-
-
-		<!-- PROJECTS -->
-
-		<!-- Permia -->
-		<section id="PermiaSensing" class="Project pt-100 pb-100 bg-light">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40 ">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-					
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="Permia Sensing title" class="pb-40 color-heading f-22 medium op-7">Permia Sensing</div>
-							<div>I worked in a team of five students to develop a machine learning algorithm to detect red palm weevil larvae infestations in coconut trees. The project was a collaboration between Imperial College London and Permia Sensing. I helped organise our trip to Sri Lanka in April 2023, where we performed UX/UI studies,<a href="https://www.youtube.com/watch?v=vlIp3KUkP3Q" class="color-heading op-7 "> partook in a podcast</a> and presented to the Coconut Research Institute. <strong>Skills:</strong> data cleaning, machine learning, AWS and UX Research</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<img src="/i/Permia/20230418132900_IMG_9430.JPG" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/Permia/IMG-20230423-WA0011.jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/Permia/IMG-20230423-WA0024.jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/Permia/IMG_5733.jpg" width="560" height="315" class="pb-15 img-fluid">
+		<section id="permia" class="Project">
+			<div class="wrap">
+				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
+				<h1>Permia Sensing</h1>
+				<p class="proj-meta">Imperial College London, Sept 2022 - Oct 2023</p>
+				<div class="proj-body">
+				<p>Red palm weevil larvae crunch through coconut trees from the inside. By the time the crunching is audible by the human ear on the outside of the tree, it is past saving.</p>
+				<figure class="inline-figure figure-small">
+					<img src="/i/permia/mic-in-tree.jpg" alt="A hand holding the probe microphone against a coconut palm trunk, its red cable trailing away">
+					<figcaption>Putting the microphone into the trunk, Sri Lanka, April 2023.</figcaption>
+				</figure>
+				<p>In a team of five, supervised by Professor Thrishantha Nanayakkara, I worked on a machine learning model that detects the larvae from the sound they make inside the trunk. The project built on top of the work of a PhD student who made a microphone to plug into the tree and collect the sound samples.</p>
+				<p>I owned the data cleaning and preparation scripts: cleaning the samples, splitting them to get more samples out of each recording, producing mel spectrograms, and getting them ready to train on. I then consulted with the engineer building our model training scripts, based on what the cleaning work had shown. The other two engineers put the models in the cloud and built the lambda functions for inference.</p>
+				<p>We tested it in Sri Lanka in April 2023, where we also ran UX research with growers, <a href="https://www.youtube.com/watch?v=vlIp3KUkP3Q">took part in a podcast</a> and presented to the Coconut Research Institute. The IP was sold to Permia Sensing.</p>
+				<p>It was the first time I had taken a model to the people who would use it to support their living. Watching growers try it on their own trees is why I want to work on problems that touch humans and the physical world.</p>
+				</div>
+				<div class="project-media">
+					<img src="/i/permia/field-1.jpg" alt="Field testing on a coconut plantation in Sri Lanka">
+					<img src="/i/permia/field-2.jpg" alt="Recording acoustic data from a palm trunk">
+					<img src="/i/permia/field-3.jpg" alt="Working with growers in the field">
+					<img src="/i/permia/field-4.jpg" alt="The team in Sri Lanka">
+				</div>
+			</div>
+		</section>
+		<section id="guard" class="Project">
+			<div class="wrap">
+				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
+				<h1>Enterprise Guard</h1>
+				<p class="proj-meta">Associate Product Manager, Miro, Aug 2024 - Aug 2025</p>
+				<div class="proj-body">
+				<p>Employees put a lot of content on shared Miro boards, and some of it should not be there: a passport number pasted into a research note, an API key sitting in a sticky on an architecture diagram. Enterprise Guard finds that content, classifies it and gives administrators the ability to lock it down. It can find hundreds of different types of sensitive content, called detector types.</p>
+				<figure class="inline-figure">
+					<img src="/i/guard/sensitive-content.svg" alt="A board of notes and stickies with two flagged: one holding a passport number, one holding an API key">
+					<figcaption>Most of a board is harmless. The job is finding the two things on it that are not.</figcaption>
+				</figure>
+				<p>My work was on improving the ability to detect sensitive content. We had to find the balance between detecting too much and flagging unnecessarily, and not flagging enough and missing the content it is supposed to catch.</p>
+				<p>When I joined the team the product was less than a year old, and nobody had measured how good the detectors were. I wrote the benchmark down, precision at or above 0.9 and recall at or above 0.7, and published that 26.5% of our detector types met it.</p>
+				<p>My next step was to create a workflow for building the dataset and testing the performance. Starting with 30 prioritised detector types, we achieved a 59% increase in recall, and our feedback led Google's DLP team to change the algorithms of five of their detectors. We also expanded detection to include Brazil's individual taxpayer identification number (CPF) and general registry number (Registro Geral, or RG).</p>
+				<p>To improve the system even more, we started scoring every detector against every other detector's samples, to surface false positives. Despite the improvements in testing, the pass rate fell. I reported the lower number and how we would create better datasets going forward.</p>
+				<figure class="inline-figure">
+					<img src="/i/guard/cross-validation.svg" alt="The Dutch BSN detector run against the Danish CPR, German ID and every other detector's test dataset, where any hit is a false positive">
+					<figcaption>The cross-validation check: run every detector against every other detector’s samples, and count what it wrongly flags.</figcaption>
+				</figure>
+				<p>I costed the full fix at roughly 150 to 300 person-days. The organisation chose not to fund it, which meant living with detectors we knew did not meet the bar.</p>
+				</div>
+				<div class="project-media">
+					<img src="/i/guard/discovery.svg" class="media-small" alt="Illustration of a magnifying glass over a fingerprint">
+				</div>
+			</div>
+		</section>
+		<section id="quiznconquer" class="Project">
+			<div class="wrap">
+				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
+				<h1>Quiz &amp; Conquer</h1>
+				<p class="proj-meta">In development, Android and iOS</p>
+				<div class="proj-body">
+				<p>A game I built to learn languages, now rebuilt for Android and iOS with AI agents doing much of the coding.</p>
+				<p>The aim of the game is to win as many tiles on the board in 60 seconds. You win tiles by correctly translating the question, and you have three opponents also racing to translate theirs.</p>
+				<p>I built the first version at university because I wanted to learn French, and then German, and flashcards bored me. It was a single-file web app with no accounts and no progression. I am rebuilding it now as native Android and iOS apps, which is mostly an exercise in agentic development, and user acquisition.</p>
+				<p>The rules live in one place. Kotlin, Swift and the JavaScript server all run against the same JSON fixtures, so no implementation can change a rule without changing the fixture first.</p>
+				<p>It doesn't catch everything. I spent an evening sure the round timer was broken, playing 90-second games while every test said 60. Both were right - I was on an old build, and eleven worktrees all called themselves 0.2.0.</p>
+				<p>Underneath, a Leitner spaced-repetition scheduler picks your words out of your own review log, and the computer opponents are tuned from that same log towards a roughly 65% player win rate, narrowly, so the games stay close enough to be worth playing.</p>
+				<p>The app currently supports ten languages to A2 level: Danish, Dutch, French, German, Italian, Korean, Levantine Arabic, Spanish, Swedish and Ukrainian. These languages were chosen as they are the ones my testers are actively learning. Arabic, Korean and Ukrainian open with an alphabet level, and AI created the courses from either official language course content or frequency of words found online.</p>
+				<p>I was wrong about building a custom keyboard for the game - users notice straight away when the subtleties of their phone's keyboard are gone. Right now, the app is good for reinforcing vocab users know 80% of the time. I am currently improving the app's ability to build up vocab from scratch.</p>
+				<p><strong>Testing:</strong> Android is on Google Play closed testing and iOS is going to TestFlight. If you would like to be part of it, send your Google Play email or iCloud email to <a href="mailto:hannah@tinpot.co.uk?subject=Quiz%20%26%20Conquer%20testing">hannah@tinpot.co.uk</a>.</p>
+				</div>
+				<div class="project-media">
+					<video src="/i/qnc/qc_01_correct_wins_tile.mp4" autoplay muted loop playsinline></video>
+					<div class="media-caption">A correct answer takes an adjacent tile.</div>
+					<video src="/i/qnc/qc_02_wrong_loses_tile.mp4" autoplay muted loop playsinline></video>
+					<div class="media-caption">A wrong one costs a life, and shows you the answer.</div>
+					<video src="/i/qnc/qc_03_win_the_game.mp4" autoplay muted loop playsinline></video>
+					<div class="media-caption">Most tiles when the clock stops wins.</div>
+					<div class="media-grid cols-3">
+						<img src="/i/qnc/home.jpg" alt="Home screen with the current unit and progress">
+						<img src="/i/qnc/units.jpg" alt="The units screen showing a structured course">
+						<img src="/i/qnc/game-choose.jpg" alt="A round in multiple-choice mode">
+						<img src="/i/qnc/game-type.jpg" alt="A round in typing mode">
+						<img src="/i/qnc/alphabet-arabic.jpg" alt="An Arabic alphabet round">
+						<img src="/i/qnc/rtl-arabic.jpg" alt="The units screen mirrored for right-to-left Arabic">
 					</div>
 				</div>
 			</div>
 		</section>
 
-		<!-- Master's -->
-		<section id="MastersProject" class="Project pt-100 pb-100 bg-light">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40 ">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-					
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="Master's Project title" class="pb-40 color-heading f-22 medium op-7">Master's Project</div>
-							<div>For my Master's project, I developed an AI model to detect mess, foreign objects and pet hair in car interiors for users of shared cars. I wrote a Python script to automate synthetic image data generation using Blender on Imperial's high performance
-								computing cluster. The data was used to train an AlexNet model in parallel on the cluster using multiple GPUs. <strong>Skills:</strong> Blender, Python, High Performance Computing Cluster, AI, ML, computer vision.</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<iframe class="youtube-player" width="560" height="315" src="https://www.youtube.com/embed/coUyxjLkdwk?html5=1"></iframe>
-						<img src="/i/Master's/dirty_000000.jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/Master's/glasses1_000003.jpg" width="560" height="315" class="pb-30 img-fluid">
-					</div>
-				</div>
+		<section id="thought-post" style="display:none">
+			<div class="wrap">
+				<button class="back"><span class="material-symbols-outlined">arrow_back</span>Back</button>
+				<div class="thought-body" id="thought-body"></div>
 			</div>
 		</section>
 
-		<!-- Ode to cardboard -->
-		<section id="AnOdeToCardboard" class="Project pt-100 pb-100 bg-light">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40 ">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-					
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="An Ode To Cardboard title" class="pb-40 color-heading f-22 medium op-7">An Ode To Cardboard</div>
-							<div>The challenge was to design and build an electromechanical machine using cardboard and an Arduino. I decided to make a four-legged bug for children that used Klann linkages, DC motors, an IR sensor and an ultrasonic sensor (for collision prevention). <strong>Skills:</strong> Cardboard prototyping, electromechanical design.</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<img src="/i/O2C/side.png" width="560" height="315" class="pb-30 img-fluid">
-						<iframe class="youtube-player" width="560" height="315" src="https://www.youtube.com/embed/2ziH1eKFCbk?html5=1"></iframe>
-						<img src="/i/O2C/user-interaction.png" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/O2C/front-side.png" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/O2C/gears.jpg" width="560" height="315" class="pb-15 img-fluid">
-						<img src="/i/O2C/internals.jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/O2C/linkage.jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/O2C/klann-linkage2.png" width="560" height="315" class="pb-30 img-fluid">
-					</div>
+		<footer class="site-footer">
+			<div class="wrap">
+				<img class="footer-mark" src="/i/favicon.png" alt="">
+				<div class="footer-links">
+					<a href="mailto:hannah@tinpot.co.uk">hannah@tinpot.co.uk</a>
+					<a href="https://www.linkedin.com/in/hannah-knight-78204819b/">LinkedIn</a>
+					<a href="https://github.com/hannahjayneknight">GitHub</a>
 				</div>
+				<div class="footer-note">Hannah Jayne Knight &middot; London</div>
 			</div>
-		</section>
+		</footer>
 
-		<!-- Q n C-->
-		<section  id="QuiznConquer" class="Project pt-100 pb-100 bg-light ">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40 ">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="Quiznconquer title" class="pb-15 color-heading f-22 medium op-7">Quiznconquer</div>
-							<div>A continuation of a university project in which we built a web app. This is a four player game that aims to make learning facts and vocabulary fun. •<a href="https://github.com/hannahjayneknight/quiznconquer" class="color-heading op-7 "> GitHub repo</a> • <a href="http://quiznconquer.com/" class="color-heading op-7 ">Website</a> • <strong>Skills:</strong> Debugging techniques, configuring a DNS, opening and using an AWS instance, JavaScript, HTML, SQLite, CSS, UI/ UX.</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<img src="/i/QnC/screenshot (1).jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/QnC/screenshot (2).jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/QnC/screenshot (3).jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/QnC/screenshot (4).jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/QnC/screenshot (5).jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/QnC/screenshot (6).jpg" width="560" height="315" class="pb-30 img-fluid">
-						<img src="/i/QnC/screenshot (7).jpg" width="560" height="315" class="pb-30 img-fluid">
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- POSE -->
-		<section  id="POSE" class="Project pt-100 pb-100 bg-light ">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="Pose title" class="pb-40 color-heading f-22 medium op-7">Pose</div>
-							<div>A team-based university project designed to improve desk health. Our final concept measures back posture using pressure sensors in a seat-pad. This measurement is sent to a desk companion via Bluetooth which mimics the user’s posture, providing a gentle nudge. <strong>Skills:</strong> Textile-based high-fi prototyping, video producing, conducting interviews with users, product design, user-based design, circuit design. <strong>Thank you to:</strong> Robert Field for his renders.</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<iframe class="youtube-player" width="560" height="315" src="https://www.youtube.com/embed/31o0sJSunsE?html5=1"></iframe>
-						<img src="/i/POSE/robot transparent.png" width="560" height="315" class="pb-40 img-fluid">
-						<img src="/i/POSE/slouch.jpg" width="560" height="315" class="pb-40 img-fluid">
-						<img src="/i/POSE/straight.jpg" width="560" height="315" class="pb-40 img-fluid">
-						<img src="/i/POSE/on-desk.jpg" width="560" height="315" class="pb-40 img-fluid">
-						</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- Robotics hackathon -->
-		<section  id="APhysicalMultiplayerBoardGameForSociallyDistancedHouseholds" class="Project pt-100 pb-100 bg-light ">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="Game title" class="pb-40 color-heading f-22 medium op-7">A physical multiplayer board game for socially distanced households</div>
-							<div><strong>WINNER OF THE IMPERIAL COLLEGE ROBOTICS SOCIETY HACKATHON 2021</strong><br><br>The criteria for this hackathon was to design something that would improve your quality of life at home during lockdown.​ Our concept was a physical board game that enables people living in different households to play together as if they were in the same room. <strong>Skills:</strong> ideation, IoT, electronics, design communication, Fusion 360. <strong>Thank you to my teammate</strong> Sam Foong.</div>	
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<img src="/i/game/game.gif" width="560" height="315" class="pb-40 img-fluid"><br><br>
-						<img src="/i/game/gamedesign.png" width="560" height="315" class="pb-40 img-fluid">
-						<!-- <img src="/i/game/gamedesign2.jpg" width="560" height="315" class="pb-40 img-fluid"> -->
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- Engineering change -->
-		<section  id="EngineeringChangeComputingProject" class="Project pt-100 pb-100 bg-light ">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="Engchange title" class="pb-40 color-heading f-22 medium op-7">Engineering Change Computing Project</div>
-							<div>A minimal viable product to show how satellite data can be used to calculate the carbon content in a plot of land. This can be used by poor farmers to measure how much carbon they own to sell on a carbon credit market. Link to the GitHub repo can be found <a href="https://github.com/Engineering-Change-Computing-Team/eng-change-computing-project" class="pb-15 color-heading op-7 mr-0" >here</a>. <strong>Skills:</strong> research, project management, team-work, leadership, UI/ UX design, Figma, docker, Flutter app development. <strong>Thank you to</strong> David Emoot, Wendy Meng, Kobi Keleman, William Wu and Oscar Zhou Chen for their work on the app; Terrence Chan for his AI algorithm. <strong>Special thanks to our supervisor </strong>Pedro Baiz.<strong></strong></div>	
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<img src="/i/engchange/Artboard1.png" width="560" height="315" class="pb-40 img-fluid">
-						<img src="/i/engchange/Artboard2.png" width="560" height="315" class="pb-40 img-fluid">
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- Commend -->
-		<section  id="Commend" class="Project pt-100 pb-100 bg-light ">
-			<div class="container px-xl-0">
-				<div class="mb-md-5 row justify-content-between align-items-center align-items-xl-start">
-					<div class="col-md-1 pb-40">
-						<button class="back">
-							<img id="back-arrow" src="/i/arrow3.png" width="45" height="24" class="mx-auto d-block">
-						</button>
-					</div>
-
-					<div class="col-md-5 pb-40">
-						<div class="col-md-5">
-							<div id="Engchange title" class="pb-40 color-heading f-22 medium op-7">Commend</div>
-							<div><strong>WINNER OF THE DESIGN ENGINEERING SELECTED INNOVATION RECOGNITION (DESIRE) AWARD 2022</strong><br><br>Commend aims to align sustainability of the rainforest with the needs of its inhabitants. We worked with the Amazon Protection Foundation to develop this concept for our Design Engineering Futures module. <strong>Thank you to my teammates</strong> James Skinner, Camilla Billari, Sibylle Rérolle and Naini Mandal. <strong>Our supervisor </strong>Thrishantha Nanayakkara.<strong></strong></div>	
-						</div>
-					</div>
-
-					<div class="col-md-6 pb-40">
-						<iframe class="youtube-player" width="560" height="315" src="https://www.youtube.com/embed/c_-k7qPmAdA"></iframe></div>
-				</div>
-			</div>
-		</section>
-
-
-		<!-- Bootstrap 4.3.1 JS -->
-		<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.bundle.min.js"></script>
-		<!-- Startup 3 JS (Custom js for all blocks) -->
-		<script type="text/javascript" src="script.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+		<script src="script.js"></script>
 	</body>
 </html>
